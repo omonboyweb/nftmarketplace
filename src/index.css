@@ -1,0 +1,149 @@
+/* Tailwind import */
+@import "tailwindcss";
+
+
+
+@theme {
+  /* Breakpoints */
+  --breakpoint-sm: 320px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+  --breakpoint-xl: 1500px;
+
+  /* Colors text */
+  --color-primary: #1E40AF;
+  --color-primary-light: #60A5FA;
+  --color-primary-dark: #1E3A8A;
+
+  --color-secondary: #9333EA;
+  --color-secondary-light: #C084FC;
+  --color-secondary-dark: #7E22CE;
+
+  --color-neutral-100: #F5F5F5;
+  --color-neutral-500: #737373;
+  --color-neutral-900: #171717;
+
+  --color-success: #22C55E;
+  --color-warning: #FACC15;
+  --color-error: #EF4444;
+
+  /* Colors */
+  --color-primary-10: #faeaf0;
+  --color-primary-20: #f7dce6;
+  --color-primary-30: #f4cbda;
+  --color-primary-40: #f0bacd;
+  --color-primary-50: #e897b4;
+  --color-primary-60: #c17e96;
+  --color-primary-70: #9b6578;
+  --color-primary-80: #744c5a;
+  --color-primary-90: #673949;
+  --color-primary-100: #4d323c;
+
+  --color-secondary-10: #e7f1d7;
+  --color-secondary-20: #dbeac3;
+  --color-secondary-30: #cfe2af;
+  --color-secondary-40: #c3db9b;
+  --color-secondary-50: #b7d487;
+  --color-secondary-60: #98b171;
+  --color-secondary-70: #6d8742;
+  --color-secondary-80: #6d8742;
+  --color-secondary-90: #44522f;
+  --color-secondary-100: #242d16;
+
+  --color-tertiary-50: #812cb9;
+  --color-tertiary-dark: #812cb9;
+  --color-tertiary-bright: #812cb9;
+
+  --color-neutral-10: #d2d4d7;
+  --color-neutral-20: #8f939a;
+  --color-neutral-30: #6a7078;
+  --color-neutral-40: #454c57;
+  --color-neutral-50: #2f3642;
+  --color-neutral-60: #202835;
+  --color-neutral-70: #1b212c;
+  --color-neutral-80: #151b23;
+  --color-neutral-90: #10141b;
+  --color-neutral-100: #0b0d12;
+
+  --color-yellow-10: #faf7d5;
+  --color-yellow-20: #f7f1b9;
+  --color-yellow-30: #f3ea96;
+  --color-yellow-40: #f0e474;
+  --color-yellow-50: #ecdd51;
+  --color-yellow-60: #e8d62e;
+  --color-yellow-70: #c1b226;
+  --color-yellow-80: #9b8f1f;
+  --color-yellow-90: #746b17;
+  --color-yellow-100: #4d470f;
+
+  --color-green-10: #d8f8de;
+  --color-green-20: #bff4c8;
+  --color-green-30: #9eeead;
+  --color-green-40: #7ee892;
+  --color-green-50: #5ee376;
+  --color-green-60: #3edd5b;
+  --color-green-70: #34b84c;
+  --color-green-80: #29933d;
+  --color-green-90: #1f6f2e;
+  --color-green-100: #154a1e;
+
+  --color-red-10: #fbd5d4;
+  --color-red-20: #f8b9b7;
+  --color-red-30: #f49693;
+  --color-red-40: #f17470;
+  --color-red-50: #ed514c;
+  --color-red-60: #ea2e28;
+  --color-red-70: #c32621;
+  --color-red-80: #9c1f1b;
+  --color-red-90: #751714;
+  --color-red-100: #4e0f0d;
+
+  --color-white: #fff;
+
+  /* Typography sizes */
+  --text-display: 96px;
+  --text-huge: 72px;
+  --text-title1: 32px;
+  --text-title2: 28px;
+  --text-title3: 26px;
+  --text-title4: 24px;
+  --text-title5: 22px;
+  --text-title6: 20px;
+  --text-subtitle1: 48px;
+  --text-subtitle2: 40px;
+  --text-text1: 20px;
+  --text-text2: 18px;
+  --text-text3: 16px;
+  --text-text4: 14px;
+  --text-caption1: 12px;
+  --text-caption2: 10px;
+
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+/* ==============================
+   DEFAULT ROOT STYLE
+   ============================== */
+:root {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+
+body {
+  background-color: #202835;
+}
+
+.container {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+}
